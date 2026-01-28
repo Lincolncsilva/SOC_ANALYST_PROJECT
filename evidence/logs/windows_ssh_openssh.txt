@@ -1,0 +1,1156 @@
+TimeCreated  : 1/28/2026 1:56:38 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		Yes
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-111-3847866527-469524349-687026318-516638107-1125189541-4252
+               	Account Name:		sshd_4252
+               	Account Domain:		VIRTUAL USERS
+               	Logon ID:		0x2072245
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x109c
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:38 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2072583
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x109c
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:38 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x20725C4
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x109c
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:41 PM
+Id           : 4625
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account failed to log on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Type:			8
+               
+               Account For Which Logon Failed:
+               	Security ID:		S-1-0-0
+               	Account Name:		lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Failure Information:
+               	Failure Reason:		Unknown user name or bad password.
+               	Status:			0xC000006D
+               	Sub Status:		0xC000006A
+               
+               Process Information:
+               	Caller Process ID:	0x109c
+               	Caller Process Name:	C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon request fails. It is generated on the 
+               computer where access was attempted.
+               
+               The Subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The Logon Type field indicates the kind of logon that was requested. The most 
+               common types are 2 (interactive) and 3 (network).
+               
+               The Process Information fields indicate which account and process on the system 
+               requested the logon.
+               
+               The Network Information fields indicate where a remote logon request originated. 
+               Workstation name is not always available and may be left blank in some cases.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:43 PM
+Id           : 4625
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account failed to log on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Type:			8
+               
+               Account For Which Logon Failed:
+               	Security ID:		S-1-0-0
+               	Account Name:		lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Failure Information:
+               	Failure Reason:		Unknown user name or bad password.
+               	Status:			0xC000006D
+               	Sub Status:		0xC000006A
+               
+               Process Information:
+               	Caller Process ID:	0x109c
+               	Caller Process Name:	C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon request fails. It is generated on the 
+               computer where access was attempted.
+               
+               The Subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The Logon Type field indicates the kind of logon that was requested. The most 
+               common types are 2 (interactive) and 3 (network).
+               
+               The Process Information fields indicate which account and process on the system 
+               requested the logon.
+               
+               The Network Information fields indicate where a remote logon request originated. 
+               Workstation name is not always available and may be left blank in some cases.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:45 PM
+Id           : 4625
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account failed to log on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Type:			8
+               
+               Account For Which Logon Failed:
+               	Security ID:		S-1-0-0
+               	Account Name:		lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Failure Information:
+               	Failure Reason:		Unknown user name or bad password.
+               	Status:			0xC000006D
+               	Sub Status:		0xC000006A
+               
+               Process Information:
+               	Caller Process ID:	0x109c
+               	Caller Process Name:	C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon request fails. It is generated on the 
+               computer where access was attempted.
+               
+               The Subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The Logon Type field indicates the kind of logon that was requested. The most 
+               common types are 2 (interactive) and 3 (network).
+               
+               The Process Information fields indicate which account and process on the system 
+               requested the logon.
+               
+               The Network Information fields indicate where a remote logon request originated. 
+               Workstation name is not always available and may be left blank in some cases.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:45 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		Yes
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-111-3847866527-469524349-687026318-516638107-1125189541-5204
+               	Account Name:		sshd_5204
+               	Account Domain:		VIRTUAL USERS
+               	Logon ID:		0x2072D99
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x1454
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:45 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x20730CE
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x1454
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:45 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x207310E
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x1454
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:48 PM
+Id           : 4625
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account failed to log on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Type:			8
+               
+               Account For Which Logon Failed:
+               	Security ID:		S-1-0-0
+               	Account Name:		lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Failure Information:
+               	Failure Reason:		Unknown user name or bad password.
+               	Status:			0xC000006D
+               	Sub Status:		0xC000006A
+               
+               Process Information:
+               	Caller Process ID:	0x1454
+               	Caller Process Name:	C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon request fails. It is generated on the 
+               computer where access was attempted.
+               
+               The Subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The Logon Type field indicates the kind of logon that was requested. The most 
+               common types are 2 (interactive) and 3 (network).
+               
+               The Process Information fields indicate which account and process on the system 
+               requested the logon.
+               
+               The Network Information fields indicate where a remote logon request originated. 
+               Workstation name is not always available and may be left blank in some cases.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:49 PM
+Id           : 4625
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account failed to log on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Type:			8
+               
+               Account For Which Logon Failed:
+               	Security ID:		S-1-0-0
+               	Account Name:		lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Failure Information:
+               	Failure Reason:		Unknown user name or bad password.
+               	Status:			0xC000006D
+               	Sub Status:		0xC000006A
+               
+               Process Information:
+               	Caller Process ID:	0x1454
+               	Caller Process Name:	C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon request fails. It is generated on the 
+               computer where access was attempted.
+               
+               The Subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The Logon Type field indicates the kind of logon that was requested. The most 
+               common types are 2 (interactive) and 3 (network).
+               
+               The Process Information fields indicate which account and process on the system 
+               requested the logon.
+               
+               The Network Information fields indicate where a remote logon request originated. 
+               Workstation name is not always available and may be left blank in some cases.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 1:56:55 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		8
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2073BE5
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x1454
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 2:23:05 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		5
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		Yes
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-111-3847866527-469524349-687026318-516638107-1125189541-6612
+               	Account Name:		sshd_6612
+               	Account Domain:		VIRTUAL USERS
+               	Logon ID:		0x2164219
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x19d4
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 2:23:05 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x216455A
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x19d4
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 2:23:05 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		3
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x216459B
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x19d4
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	-
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		sshd
+               	Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+
+TimeCreated  : 1/28/2026 2:23:09 PM
+Id           : 4624
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : An account was successfully logged on.
+               
+               Subject:
+               	Security ID:		S-1-5-18
+               	Account Name:		WIN-L1VQ7B6MMEL$
+               	Account Domain:		WORKGROUP
+               	Logon ID:		0x3E7
+               
+               Logon Information:
+               	Logon Type:		8
+               	Restricted Admin Mode:	-
+               	Remote Credential Guard:	-
+               	Virtual Account:		No
+               	Elevated Token:		Yes
+               
+               Impersonation Level:		Impersonation
+               
+               New Logon:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2164656
+               	Linked Logon ID:		0x0
+               	Network Account Name:	-
+               	Network Account Domain:	-
+               	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+               
+               Process Information:
+               	Process ID:		0x19d4
+               	Process Name:		C:\Windows\System32\OpenSSH\sshd.exe
+               
+               Network Information:
+               	Workstation Name:	WIN-L1VQ7B6MMEL
+               	Source Network Address:	-
+               	Source Port:		-
+               
+               Detailed Authentication Information:
+               	Logon Process:		Advapi  
+               	Authentication Package:	Negotiate
+               	Transited Services:	-
+               	Package Name (NTLM only):	-
+               	Key Length:		0
+               
+               This event is generated when a logon session is created. It is generated on the 
+               computer that was accessed.
+               
+               The subject fields indicate the account on the local system which requested the 
+               logon. This is most commonly a service such as the Server service, or a local 
+               process such as Winlogon.exe or Services.exe.
+               
+               The logon type field indicates the kind of logon that occurred. The most common 
+               types are 2 (interactive) and 3 (network).
+               
+               The New Logon fields indicate the account for whom the new logon was created, 
+               i.e. the account that was logged on.
+               
+               The network fields indicate where a remote logon request originated. Workstation 
+               name is not always available and may be left blank in some cases.
+               
+               The impersonation level field indicates the extent to which a process in the 
+               logon session can impersonate.
+               
+               The authentication information fields provide detailed information about this 
+               specific logon request.
+               	- Logon GUID is a unique identifier that can be used to correlate this event 
+               with a KDC event.
+               	- Transited services indicate which intermediate services have participated in 
+               this logon request.
+               	- Package name indicates which sub-protocol was used among the NTLM protocols.
+               	- Key length indicates the length of the generated session key. This will be 0 
+               if no session key was requested.
+

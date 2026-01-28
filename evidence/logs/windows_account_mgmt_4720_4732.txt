@@ -1,0 +1,110 @@
+TimeCreated  : 1/28/2026 2:10:53 PM
+Id           : 4720
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : A user account was created.
+               
+               Subject:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2073BE5
+               
+               New Account:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1001
+               	Account Name:		soc_test_win
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Attributes:
+               	SAM Account Name:	soc_test_win
+               	Display Name:		<value not set>
+               	User Principal Name:	-
+               	Home Directory:		<value not set>
+               	Home Drive:		<value not set>
+               	Script Path:		<value not set>
+               	Profile Path:		<value not set>
+               	User Workstations:	<value not set>
+               	Password Last Set:	<never>
+               	Account Expires:		<never>
+               	Primary Group ID:	513
+               	Allowed To Delegate To:	-
+               	Old UAC Value:		0x0
+               	New UAC Value:		0x15
+               	User Account Control:	
+               		Account Disabled
+               		'Password Not Required' - Enabled
+               		'Normal Account' - Enabled
+               	User Parameters:	<value not set>
+               	SID History:		-
+               	Logon Hours:		All
+               
+               Additional Information:
+               	Privileges		-
+
+TimeCreated  : 1/28/2026 2:12:22 PM
+Id           : 4720
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : A user account was created.
+               
+               Subject:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2073BE5
+               
+               New Account:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1002
+               	Account Name:		soc_test_win
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               
+               Attributes:
+               	SAM Account Name:	soc_test_win
+               	Display Name:		<value not set>
+               	User Principal Name:	-
+               	Home Directory:		<value not set>
+               	Home Drive:		<value not set>
+               	Script Path:		<value not set>
+               	Profile Path:		<value not set>
+               	User Workstations:	<value not set>
+               	Password Last Set:	<never>
+               	Account Expires:		<never>
+               	Primary Group ID:	513
+               	Allowed To Delegate To:	-
+               	Old UAC Value:		0x0
+               	New UAC Value:		0x15
+               	User Account Control:	
+               		Account Disabled
+               		'Password Not Required' - Enabled
+               		'Normal Account' - Enabled
+               	User Parameters:	<value not set>
+               	SID History:		-
+               	Logon Hours:		All
+               
+               Additional Information:
+               	Privileges		-
+
+TimeCreated  : 1/28/2026 2:14:36 PM
+Id           : 4732
+ProviderName : Microsoft-Windows-Security-Auditing
+MachineName  : WIN-L1VQ7B6MMEL
+Message      : A member was added to a security-enabled local group.
+               
+               Subject:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1000
+               	Account Name:		Lincoln-win-server
+               	Account Domain:		WIN-L1VQ7B6MMEL
+               	Logon ID:		0x2073BE5
+               
+               Member:
+               	Security ID:		S-1-5-21-184667415-3764163809-1574430917-1002
+               	Account Name:		-
+               
+               Group:
+               	Security ID:		S-1-5-32-544
+               	Group Name:		Administrators
+               	Group Domain:		Builtin
+               
+               Additional Information:
+               	Privileges:		-
+

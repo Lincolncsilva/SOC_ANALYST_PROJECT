@@ -1,0 +1,9 @@
+2026-01-27 15:24:40.756945+00:00	sshd	-	pam_unix(sshd:session): session opened for user lincoln-vm(uid=1000) by lincoln-vm(uid=0)
+2026-01-27 15:24:56.340128+00:00	sshd	-	pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.215.1  user=lincoln-vm
+2026-01-27 15:24:58.261172+00:00	sshd	-	Failed password for lincoln-vm from 192.168.215.1 port 57082 ssh2
+2026-01-27 15:25:03.789125+00:00	sshd	-	Failed password for lincoln-vm from 192.168.215.1 port 57082 ssh2
+2026-01-27 15:25:07.746813+00:00	sshd	-	Failed password for lincoln-vm from 192.168.215.1 port 57082 ssh2
+2026-01-27 15:25:07.754187+00:00	sshd	-	Connection closed by authenticating user lincoln-vm 192.168.215.1 port 57082 [preauth]
+2026-01-27 15:25:07.754875+00:00	sshd	-	PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.215.1  user=lincoln-vm
+2026-01-27 15:25:17.790484+00:00	sshd	-	Accepted password for lincoln-vm from 192.168.215.1 port 50136 ssh2
+2026-01-27 15:25:17.793205+00:00	sshd	-	pam_unix(sshd:session): session opened for user lincoln-vm(uid=1000) by lincoln-vm(uid=0)

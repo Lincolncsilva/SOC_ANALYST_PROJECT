@@ -1,0 +1,22 @@
+title: Windows Local User Created (4720)
+id: 5b0c7c8b-1f5a-4b95-9b87-win-4720-demo
+status: experimental
+description: Detects local user account creation on Windows (Security Event ID 4720).
+author: Lincoln (lab)
+date: 2026/01/28
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4720
+  condition: selection
+fields:
+  - EventID
+  - Message
+falsepositives:
+  - Legitimate IT provisioning
+  - Local admin maintenance
+level: high
+tags:
+  - attack.t1136.001

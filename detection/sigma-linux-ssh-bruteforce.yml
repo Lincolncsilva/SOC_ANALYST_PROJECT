@@ -1,0 +1,23 @@
+title: Linux SSH Brute Force (Failed password burst)
+id: 3c49af1d-3d24-4e4f-9a77-ssh-bruteforce-demo
+status: experimental
+description: Detects repeated SSH authentication failures that may indicate brute force attempts.
+author: Lincoln (lab)
+date: 2026/01/28
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    Message|contains:
+      - "Failed password"
+      - "Invalid user"
+  condition: selection
+fields:
+  - Message
+falsepositives:
+  - Vulnerability scanners
+  - Misconfigured automation
+level: medium
+tags:
+  - attack.t1110
